@@ -1,0 +1,30 @@
+# Requirements pour l'application Oraimo Scanner
+# Application mobile développée avec KivyMD
+
+# Framework principal
+kivy>=2.1.0
+kivymd>=1.2.0
+
+# Dépendances pour les fonctionnalités système
+plyer>=2.1.0
+
+# Traitement d'images et vision par ordinateur
+opencv-python>=4.8.0
+
+# Requêtes HTTP pour l'API
+requests>=2.31.0
+
+# Encodage/décodage d'images
+Pillow>=10.0.0
+
+# Dépendances système (optionnelles selon la plateforme)
+# Pour Android (buildozer)
+# pyjnius>=1.4.0
+# android>=0.1.0
+
+# Pour iOS (kivy-ios)
+# pyobjus>=1.2.0
+
+# Utilitaires supplémentaires
+# certifi>=2023.0.0  # Certificats SSL pour requests
+# urllib3>=2.0.0     # Support HTTP avancé
